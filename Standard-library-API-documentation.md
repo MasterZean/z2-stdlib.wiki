@@ -32,7 +32,7 @@ List of documented classes:
 * [sys.core.StopWatch](https://github.com/MasterZean/z2-stdlib/blob/master/stdlib/sys.core/time/sys.core.StopWatch.api.md)
 * [sys.core.Class](https://github.com/MasterZean/z2-stdlib/blob/master/stdlib/sys.core/sys.core.Class.api.md)
 * [sys.core.Math](https://github.com/MasterZean/z2-stdlib/blob/master/stdlib/sys.core/sys.core.Math.api.md)
-* [sys.core.System](https://github.com/MasterZean/z2-stdlib/blob/master/stdlib/sys.core/sys.core.System.api.md)
+* [sys.core.lang.System](https://github.com/MasterZean/z2-stdlib/blob/master/stdlib/sys.core/sys.core.lang.System.api.md)
 * [sys.core.SystemCPU](https://github.com/MasterZean/z2-stdlib/blob/master/stdlib/sys.core/sys.core.SystemCPU.api.md)
 * [sys.core.SystemDebug](https://github.com/MasterZean/z2-stdlib/blob/master/stdlib/sys.core/sys.core.SystemDebug.api.md)
 * [sys.core.SystemTrace](https://github.com/MasterZean/z2-stdlib/blob/master/stdlib/sys.core/sys.core.SystemTrace.api.md)
