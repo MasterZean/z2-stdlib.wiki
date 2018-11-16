@@ -1,5 +1,5 @@
 List of documented classes:
-* [sys.core.ColorRGBA](https://github.com/MasterZean/z2-stdlib/blob/develop/stdlib/sys.core/color/sys.core.ColorRGBA.api.md)
+* [sys.core.ColorRGBA](https://github.com/MasterZean/z2-stdlib/blob/master/stdlib/sys.core/color/sys.core.ColorRGBA.api.md)
 * [sys.core.DynamicBlock](https://github.com/MasterZean/z2-stdlib/blob/develop/stdlib/sys.core/container/sys.core.DynamicBlock.api.md)
 * [sys.core.lang.CArray](https://github.com/MasterZean/z2-stdlib/blob/develop/stdlib/sys.core/container/sys.core.lang.CArray.api.md)
 * [sys.core.lang.ReadSlice](https://github.com/MasterZean/z2-stdlib/blob/develop/stdlib/sys.core/container/sys.core.lang.ReadSlice.api.md)
